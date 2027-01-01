@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Ngọc Rồng Offline</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Ngọc Rồng"><meta name="theme-color" content="#101a2c"><meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="bieu-tuong.png"><link rel="icon" href="bieu-tuong.png">
+<style>
+:root{--nen:#101a2c;--the:#1b2942;--vien:#31456a;--chu:#eef3fb;--mo:#9fb2cf;--cam:#ff9d2e;--do:#ff6b5e}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--nen);color:var(--chu);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+body.choi{background:#000;position:fixed;inset:0;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#khung{position:fixed;display:none;background:#000;touch-action:none;transform-origin:0 0}.choi #khung{display:block}#man{position:absolute;display:block;touch-action:none}
+#dau{max-width:520px;min-height:100%;margin:0 auto;padding:max(24px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));display:flex;flex-direction:column;justify-content:center;gap:16px}.choi #dau{display:none}
+h1{font-size:30px;line-height:1.15;margin:0;letter-spacing:-.02em;text-wrap:balance}h1+p{margin:6px 0 0;color:var(--mo)}
+button,label.nut{font:inherit;color:inherit;border:1px solid var(--vien);background:var(--the);border-radius:12px;padding:12px 16px;min-height:48px;cursor:pointer;text-align:center;display:inline-flex;align-items:center;justify-content:center}button:disabled{opacity:.55}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--cam);outline-offset:2px}
+#vao{background:var(--cam);border-color:var(--cam);color:#1d1204;font-weight:700;font-size:19px;min-height:58px;width:100%}
+#thanh{height:8px;border-radius:4px;background:var(--the);overflow:hidden}#thanh i{display:block;height:100%;width:0;background:var(--cam);transition:width .2s}#tt{color:var(--mo);font-size:15px;min-height:1.45em;font-variant-numeric:tabular-nums}#tt.loi{color:var(--do)}
+.the{border:1px solid var(--vien);border-radius:14px;background:var(--the)}.hang{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;min-height:52px}.hang+.hang{border-top:1px solid var(--vien)}.hang select{font:inherit;color:var(--chu);background:var(--nen);border:1px solid var(--vien);border-radius:9px;padding:8px 10px;min-height:40px}
+.doi{display:grid;grid-template-columns:1fr 1fr;gap:10px}.nho{color:var(--mo);font-size:14px;margin:0}
+#go{position:fixed;z-index:5;left:50%;top:max(8px,env(safe-area-inset-top));transform:translateX(-50%);width:min(520px,calc(100vw - 24px - env(safe-area-inset-left) - env(safe-area-inset-right)));display:none;gap:8px}#go.hien{display:flex}#go input{flex:1;min-width:0;font:16px/1.2 inherit;font-size:16px;color:#111;background:#fff;border:2px solid var(--cam);border-radius:10px;padding:9px 12px;-webkit-user-select:text;user-select:text}#go button{min-height:42px;padding:8px 16px;background:var(--cam);border-color:var(--cam);color:#1d1204;font-weight:700}
+#nutthem{position:absolute;z-index:3;top:0;left:50%;margin-left:-22px;width:44px;min-height:30px;height:30px;padding:0;border:0;border-radius:0 0 12px 12px;background:rgba(0,0,0,.32);color:rgba(255,255,255,.8);font-size:18px;line-height:1}
+#bang{position:fixed;inset:0;z-index:6;background:rgba(6,10,18,.72);display:none;align-items:center;justify-content:center;padding:14px}#bang.hien{display:flex}#bang>div{width:min(420px,100%);max-height:100%;overflow:auto;display:grid;gap:10px;padding:14px;background:var(--nen);border:1px solid var(--vien);border-radius:16px;touch-action:pan-y}
+#bao{position:absolute;z-index:4;right:8px;bottom:4px;font-size:12px;color:#fff;background:rgba(0,0,0,.5);border-radius:8px;padding:2px 8px;pointer-events:none;display:none}
+@media (orientation:landscape) and (max-height:480px){#dau{max-width:860px;display:grid;grid-template-columns:1fr 1fr;align-items:center;align-content:center;gap:12px 24px;padding-top:14px;padding-bottom:14px}#dau>.trai{display:grid;gap:12px}#dau>.phai{display:grid;gap:10px}h1{font-size:25px}.hang{min-height:46px;padding:6px 12px}}
+.trai,.phai{display:grid;gap:14px}
+@media (prefers-reduced-motion:reduce){#thanh i{transition:none}}
+</style></head><body>
+<main id="dau"><div class="trai"><div><h1>Ngọc Rồng Offline</h1><p>Chơi một mình ngay trên điện thoại, không cần máy tính.</p></div>
+<div><div id="thanh" role="progressbar" aria-label="Tiến độ tải"><i></i></div><div id="tt" aria-live="polite">Đang mở…</div></div>
+<button id="vao" disabled>Chơi</button><p class="nho" id="mach"></p></div>
+<div class="phai"><div class="the"><label class="hang">Cỡ hình<select id="cCo"><option value="230">To</option><option value="264">Vừa</option><option value="300">Nhỏ</option></select></label><label class="hang">Số bot trong game<select id="cBot"><option value="0">Không có</option><option value="30">30</option><option value="60">60</option><option value="100">100</option></select></label><label class="hang">Âm thanh<select id="cTieng"><option value="1">Bật</option><option value="0">Tắt</option></select></label></div>
+<div class="doi"><button id="xuat" disabled>Lưu ra tệp</button><label class="nut" for="nhap">Mở tệp đã lưu</label><input id="nhap" type="file" hidden></div><p class="nho">Nhân vật tự lưu trong điện thoại. Xóa dữ liệu trình duyệt là mất, nên thỉnh thoảng bấm “Lưu ra tệp”.</p></div></main>
+<div id="khung"><canvas id="man"></canvas><button id="nutthem" aria-label="Bảng chọn">⋯</button><div id="bao"></div></div>
+<form id="go"><input id="chu" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="Gõ chữ cho game"><button>Xong</button></form>
+<div id="bang"><div><button id="bTiep">Chơi tiếp</button><button id="bTieng">Âm thanh</button><button id="bXuat">Lưu nhân vật ra tệp</button><button id="bThoat">Về màn hình đầu</button></div></div>
+<script src="game.js"></script></body></html>
